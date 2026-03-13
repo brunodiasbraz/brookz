@@ -1,0 +1,17 @@
+{
+  "Memorias_de_um_Suicida": {
+    "title": "Memórias de um Suicida",
+    "author": "Yvonne A. Pereira",
+    "coverFile": "memorias-de-um-suicida.jpg"
+  },
+  "O_Ceu_Pode_Esperar": {
+    "title": "O Céu Pode Esperar",
+    "author": "Vera Lúcia Marinzeck de Carvalho / Antônio Carlos",
+    "coverFile": "o-ceu-pode-esperar.jpg"
+  },
+  "O_Jardim_dos_Girassois":{
+    "title": "O Jardim dos Girassóis",
+    "author": "Lygia Barbiére Amaral",
+    "coverFile": "o-jardim-dos-girassois.jpg"
+  }
+}

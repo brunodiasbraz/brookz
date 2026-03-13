@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 38 36% 92%;
+    --foreground: 28 29% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 28 29% 15%;
+    --primary: 26 53% 35%;
+    --primary-foreground: 38 45% 97%;
+    --secondary: 36 30% 87%;
+    --secondary-foreground: 28 29% 20%;
+    --muted: 36 26% 85%;
+    --muted-foreground: 27 10% 38%;
+    --accent: 17 75% 86%;
+    --accent-foreground: 17 52% 25%;
+    --border: 34 24% 78%;
+    --input: 34 24% 78%;
+    --ring: 26 53% 35%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply min-h-screen bg-background font-sans text-foreground antialiased;
+    background-image:
+      radial-gradient(circle at top, rgba(194, 137, 74, 0.16), transparent 30%),
+      linear-gradient(135deg, rgba(248, 240, 227, 0.95), rgba(235, 226, 208, 0.92));
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  button,
+  input,
+  audio {
+    font: inherit;
+  }
+}
